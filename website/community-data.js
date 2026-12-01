@@ -1,6 +1,6 @@
 window.OPC_COMMUNITY = {
   "repo": "WUBING2023/OPCStudio",
-  "generated": "2026-11-30T13:37:29.649247Z",
+  "generated": "2026-12-01T21:01:01.261756Z",
   "stars": 2,
   "located": 0,
   "countries": [],
